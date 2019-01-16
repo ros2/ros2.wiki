@@ -1,3 +1,3 @@
 The ROS 2 Wiki has moved to [https://index.ros.org/doc/ros2](https://index.ros.org/doc/ros2).
 
-This page now lives at [https://index.ros.org/doc/ros2/Beta2-Overview/](https://index.ros.org/doc/ros2/Beta2-Overview/).
+This page now lives at [https://index.ros.org/doc/ros2/Releases/Beta2-Overview/](https://index.ros.org/doc/ros2/Releases/Beta2-Overview/).

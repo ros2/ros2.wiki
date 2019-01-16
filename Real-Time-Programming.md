@@ -1,3 +1,3 @@
 The ROS 2 Wiki has moved to [https://index.ros.org/doc/ros2](https://index.ros.org/doc/ros2).
 
-This page now lives at [https://index.ros.org/doc/ros2/Real-Time-Programming/](https://index.ros.org/doc/ros2/Real-Time-Programming/).
+This page now lives at [https://index.ros.org/doc/ros2/Tutorials/Real-Time-Programming/](https://index.ros.org/doc/ros2/Tutorials/Real-Time-Programming/).

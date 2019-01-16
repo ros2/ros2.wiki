@@ -1,3 +1,3 @@
 The ROS 2 Wiki has moved to [https://index.ros.org/doc/ros2](https://index.ros.org/doc/ros2).
 
-This page now lives at [https://index.ros.org/doc/ros2/Python-Programming/](https://index.ros.org/doc/ros2/Python-Programming/).
+This page now lives at [https://index.ros.org/doc/ros2/Tutorials/Python-Programming/](https://index.ros.org/doc/ros2/Tutorials/Python-Programming/).

@@ -1,3 +1,3 @@
 The ROS 2 Wiki has moved to [https://index.ros.org/doc/ros2](https://index.ros.org/doc/ros2).
 
-This page now lives at [https://index.ros.org/doc/ros2/catment/](https://index.ros.org/doc/ros2/catment/).
+This page now lives at [https://index.ros.org/doc/ros2/Tutorials/catment/](https://index.ros.org/doc/ros2/Tutorials/catment/).

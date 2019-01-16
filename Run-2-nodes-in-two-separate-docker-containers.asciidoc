@@ -1,3 +1,9 @@
+The ROS 2 Wiki has moved to https://index.ros.org/doc/ros2.
+
+An equivalent page for this now lives at https://index.ros.org/doc/ros2/Tutorials/Run-2-nodes-in-two-separate-docker-containers/.
+
+---
+
 Open a terminal. Run the image in a container in interactive mode and launch a topic publisher (executable `talker` from the package `demo_nodes_cpp`) with `ros2 run`.
 
     $ docker run -it --rm osrf/ros2:ardent-basic ros2 run demo_nodes_cpp talker

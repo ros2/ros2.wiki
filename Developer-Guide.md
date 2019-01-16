@@ -1,3 +1,3 @@
 The ROS 2 Wiki has moved to [https://index.ros.org/doc/ros2](https://index.ros.org/doc/ros2).
 
-This page now lives at [https://index.ros.org/doc/ros2/Developer-Guide/](https://index.ros.org/doc/ros2/Developer-Guide/).
+This page now lives at [https://index.ros.org/doc/ros2/Contributing/Developer-Guide/](https://index.ros.org/doc/ros2/Contributing/Developer-Guide/).

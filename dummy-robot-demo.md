@@ -1,3 +1,3 @@
 The ROS 2 Wiki has moved to [https://index.ros.org/doc/ros2](https://index.ros.org/doc/ros2).
 
-This page now lives at [https://index.ros.org/doc/ros2/dummy-robot-demo/](https://index.ros.org/doc/ros2/dummy-robot-demo/).
+This page now lives at [https://index.ros.org/doc/ros2/Tutorials/dummy-robot-demo/](https://index.ros.org/doc/ros2/Tutorials/dummy-robot-demo/).
